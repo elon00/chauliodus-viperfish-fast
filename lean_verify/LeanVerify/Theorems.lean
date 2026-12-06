@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms chauliodus_viperfish_fast_reentrancy_blocked
+#print axioms chauliodus_viperfish_fast_underpaid_rejected
+#print axioms chauliodus_viperfish_fast_zero_owner_rejected
+#print axioms chauliodus_viperfish_fast_mint_preserves_cap
+#print axioms chauliodus_viperfish_fast_mint_conserves_supply_diff
+end LeanVerify
